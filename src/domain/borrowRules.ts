@@ -88,7 +88,7 @@ export function addItem(items: readonly Equipment[], name: string): Equipment[] 
   // return todo("CP4 addItem", items, name);
   const trimmedName = name.trim();
   if (trimmedName === "") {
-    throw new Error("Item name cannot be empty");
+    throw new Error("ชื่ออุปกรณ์ไม่สามารถเว้นว่างได้");
   }
 
   const nextId = items.length === 0 ? 1 : Math.max(...items.map((item) => item.id)) + 1;
