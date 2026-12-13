@@ -1,5 +1,5 @@
 // CP1: เขียน type ของข้อมูลอุปกรณ์ แทนที่สองบรรทัดที่มี TODO
-//
+
 // Lab 1 เก็บสถานะเป็น available: true / false
 // Lab 2 เปลี่ยนเป็น status ที่มีได้สองค่า และเก็บว่าใครยืม
 //
@@ -12,6 +12,11 @@
 //
 // ผลที่ควรเห็น: npm run typecheck ไม่มี error ใน types.ts, store.ts และ test/
 
-export type Status = never; // TODO CP1
+export type Status = "available" | "borrowed"; // TODO CP1
 
-export interface Equipment {} // TODO CP1
+export interface Equipment {
+    id: number;
+    name: string;
+    status: Status;
+    borrowedBy?: string;
+} // TODO CP1
