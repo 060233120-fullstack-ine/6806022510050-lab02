@@ -23,7 +23,7 @@ function countHeld(items: readonly Equipment[], userId: string): number {
 export function listAvailable(items: readonly Equipment[]): Equipment[] {
   // return todo("CP2 listAvailable", items);
   return items.filter((items)=>{
-    return items.status == 'available'
+    return items.status === 'available'
   })
 }
 
